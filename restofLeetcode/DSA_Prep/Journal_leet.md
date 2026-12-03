@@ -706,3 +706,6 @@ Did 2 today
 ## Day 121: 07/24/26: Taking It Easy
 Going to take it easy for a bit. I stress to hard over leetcode and getting better. Going to keep doing them just not kill myself.
 Did 1 today
+
+## Day 122: 12/2/26: Getting Back Into It For Prep
+Getting back into it for prep today, going to see what I can do
