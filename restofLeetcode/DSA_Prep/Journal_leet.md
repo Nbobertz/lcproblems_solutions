@@ -709,3 +709,8 @@ Did 1 today
 
 ## Day 122: 12/2/26: Getting Back Into It For Prep
 Getting back into it for prep today, going to see what I can do
+Did like 4 of them
+
+## Day 123: 12/3/26: Back at it again with the white leetcodes
+Doing two pointers today, these are pretty fun so long as you get the moving of the pointers logic down
+So far did 1 today, simple reverse string
