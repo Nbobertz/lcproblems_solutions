@@ -713,4 +713,4 @@ Did like 4 of them
 
 ## Day 123: 12/3/26: Back at it again with the white leetcodes
 Doing two pointers today, these are pretty fun so long as you get the moving of the pointers logic down
-So far did 1 today, simple reverse string
+So far did 2 today, simple reverse string and the palindrom classic one.
