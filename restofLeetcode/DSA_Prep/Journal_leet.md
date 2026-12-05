@@ -714,3 +714,6 @@ Did like 4 of them
 ## Day 123: 12/3/26: Back at it again with the white leetcodes
 Doing two pointers today, these are pretty fun so long as you get the moving of the pointers logic down
 So far did 3 today, simple reverse string and the palindrom classic one. Also did the two sum binary search
+
+## Day 124: 12/4/26: On Stacks Again
+For whatever reason monotonic stack problems can be brutal if you are not prepared which means I am going to do those nonstop.
